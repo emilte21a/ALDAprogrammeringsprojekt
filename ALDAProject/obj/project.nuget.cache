@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "DVXqrqTiZes=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\macho\\OneDrive\\Skrivbord\\ALDAprogrammeringsprojekt\\ALDAProject\\ALDAProject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\macho\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
