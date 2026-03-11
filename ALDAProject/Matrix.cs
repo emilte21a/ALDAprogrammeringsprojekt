@@ -88,6 +88,22 @@ class Matrix
         return convertedPos;
     }
 
+    /// <summary>
+    /// Dikjstras algoritm. Den beräknar den kortaste vägen mellan två celler i en viktad graf, i detta fallet en 2D-matris med celler. 
+    /// Algoritmen kollar varje cells kostnad och beräknar därmed den kortaste och billigaste vägen mellan start och target. 
+    /// Algoritmen ignorerar även de celler som är markerade som "selected". De celler är alltså blockerade och kommer att hindra 
+    /// algoritmen från att traversera den cellen under beräkningen.
+    /// </summary>
+    /// <param name="start"></param>
+    /// Den position som algoritmen ska börja från. Positionen måste ligga innanför matrisen och får inte vara markerad som selected.
+    /// <param name="target"></param>
+    /// Den position som algoritmen har som mål att nå. Denna position måste även ligga innanför matrisen och får inte heller vara 
+    /// markerad som selected
+    /// <returns>
+    /// En lista av koordinater, i detta fallet en tuple av int, som representerar den kortaste vägen från start till target-positionen.
+    /// Listan innehåller både start och target-cellerna och i det fallet att ingen väg hittas returneras en tom lista.
+    /// </returns>
+
     public List<(int x, int y)> Dijkstra((int x, int y) start, (int x, int y) target)
     {
         if (matrix[start.x, start.y].IsSelected())
